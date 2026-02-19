@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 2em ;
+    background-color: #ededed ;
+}
+
+h1, h2 {
+    color: blue;
+    border-bottom: solid 1px#929ca4;
+}
+
+ p:first-of-type .special-letter  {
+    font-size: 30px;
+} 
+
+.features{
+    color: #cc1c0d;
+    font-weight: 600;
+}
+#testimonial-1 {
+    font-style: italic;
+    margin-left: 50px;
+}
+
+#testimonial-2 {
+    font-style: italic;
+    margin-left: 50px;
+}
+
+a {
+    color: #007bef;
+    text-decoration: none;
+    
+}
+a:hover {
+    color: #cc118b;
+    text-decoration: underline;
+}
+
+.ul {
+    list-style-type: none;
+}  
+
+ul li:first-child {
+    color: blue;
+}
+
+ul li:last-child {
+    color: red;
+}

@@ -1,0 +1,83 @@
+body {
+    width: 960px;
+    max-width: 100%;
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 2em;
+}
+
+header {
+image {
+      max-width: 100%;
+}
+}
+
+section {
+ul li {    
+    list-style-type: none;
+    margin-left: 0%;
+}
+a {
+    color: #b3679b;
+}
+a:hover {
+    color: #222e50;
+}
+}
+
+a {
+    color: #b3679b;
+}
+a:hover {
+    color: #222e50;
+}
+
+.feature-container {
+    img {
+        width: 300px;
+        border-radius: 20px;
+        margin-left: 33%;
+}
+    background-color: #efefef;
+    padding-top: 10px;
+    padding-right: 2%;
+    padding-left: 3%;
+    border-radius: 20px;
+    
+    #cat-care  {
+    text-align: center;
+   } 
+    #quizzes {
+    text-align: center;   
+    } 
+    #community {
+    text-align: center;
+    }
+p:last-of-type {
+    text-align: right;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
